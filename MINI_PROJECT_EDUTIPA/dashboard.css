@@ -1,0 +1,232 @@
+/*buat background*/
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: white;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* buat background sidebar */
+.sidebar {
+    width: 180px;
+    background: url('img/bgside.png') no-repeat center center/cover;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.sidebar-header {
+    text-align: center;
+}
+
+.sidebar-header .logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 2px solid white;
+}
+
+.sidebar-header h2 {
+    margin: 0;
+    font-size: 25px;
+    color: #004a54;
+}
+
+/*buat bagian menu menu*/
+.menu a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    margin: 5px 0;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.menu a.active,
+.menu a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.menu a .icon {
+    width: 22px;   /* ukuran logo */
+    height: 22px;
+    margin-right: 10px;
+}
+
+.menu {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.menu a {
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 30px;
+    color: #004a54;
+    text-align: center;
+    background: rgba(255,255,255,0.6);
+    transition: 0.3s;
+}
+.menu a:hover,
+.menu a.active {
+    background: #007b87;
+    color: white;
+}
+
+
+/* Konten */
+.content {
+    flex: 1;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+.content.full {
+    margin-left: 0;
+    width: 100%;
+}
+
+.content-header h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+.content-header p {
+    margin: 0;
+    font-size: 14px;
+    color: #444;
+    font-style: italic;
+}
+/* fotoo panjang */
+.foto {
+    margin: 0;  /* hapus jarak atas */
+    border-radius: 0 0 12px 12px; /* biar atasnya nempel, bawah tetap melengkung */
+    background: url('img/bnner.png') no-repeat top center/cover; /* bikin nempel ke atas */
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+}
+
+
+/* teks halo admin */
+.foto-text h1 {
+    margin: 0;
+    font-size: 50px;
+    font-weight: bold;
+    color: #004a54;
+    text-shadow: 1px 1px 3px rgba(255,255,255,0.8); /* biar tetap kebaca */
+}
+.foto-text p {
+    margin: 5px 0 0;
+    font-size: 16px;
+    color: #004a54;
+    text-shadow: 1px 1px 3px rgba(255,255,255,0.8);
+}
+.tulisan-daftar h2 {
+    font-family: 'Boogaloo', cursive;
+    font-size: 32px;
+    text-align: center;
+    color: #215d63; /* bisa diganti sesuai tema */
+    margin-bottom: 15px;
+}
+
+
+/* buat ngesearch */
+.search-container {
+    display: flex;
+    justify-content: center;  /* biar ke tengah */
+    align-items: center;
+    margin: 20px 0;
+    gap: 10px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    border: 2px solid #004a54;
+    border-radius: 25px;
+    padding: 5px 10px;
+    width: 400px;   /* atur lebar sesuai kebutuhan */
+    background: white;
+}
+.search img {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+.search input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+}
+
+
+
+/* buat tabell */
+.table-section table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 10px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.table-section th,
+.table-section td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+.table-section th {
+    background: #2c3e50;
+    color: white;
+}
+.table-section tr:nth-child(even) {
+    background: #f9f9f9;
+}
+.table-section img {
+    max-width: 60px;
+    max-height: 80px;
+    border-radius: 5px;
+}
+
+/* buat button button dan warnanyaa */
+.btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+.btn.blue { background: #3498db; }
+.btn.red { background: #e74c3c; }
+.btn.green { background: #2ecc71; }
+.btn.blue:hover { background: #2980b9; }
+.btn.red:hover { background: #c0392b; }
+.btn.green:hover { background: #27ae60; }
+
+/* footer */
+.footer {
+    background: #3c5552;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 14px;
+    margin-top: 20px;
+    border-radius: 8px;
+}

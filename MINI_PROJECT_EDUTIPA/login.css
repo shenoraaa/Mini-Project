@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/*buat background*/
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  background: url('img/bgperpus.png') no-repeat center center/cover;
+  padding: 0 150px;
+}
+
+/*buat logo*/
+.logo {
+  margin-bottom: 15px;
+}
+
+.logo img {
+  width: 60px; 
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/*buat form login*/
+.input-group {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      background: #f1f1f1;
+      border-radius: 8px;
+      padding: 5px 10px;
+    }
+
+    .input-group img {
+      width: 20px;
+      height: 20px;
+      margin-right: 10px;
+    }
+
+    .input-group input {
+      border: none;
+      outline: none;
+      background: transparent;
+      flex: 1;
+      font-size: 14px;
+      padding: 8px;
+    }
+    
+ /*buat error*/
+.error-message {
+color: red;
+font-size: 13px;
+margin-top: 5px;
+display: block;
+    }
+    
+ .error-message {
+      color: red;
+      font-size: 13px;
+      margin-top: 5px;
+      display: block;
+      text-align: center;
+    }
+/*untuk box form login*/ 
+.form-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 35px;
+  border-radius: 16px;
+  box-shadow: 0px 8px 24px rgba(0,0,0,0.25);
+  width: 350px;
+  text-align: center;
+}
+
+.form-container h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+.form-container .suruhan {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/*buat input user sm pw*/
+.input-group {
+  margin-bottom: 15px;
+  position: relative;
+}
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid white;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+.input-group input:focus {
+  border-color: #06b6d4;
+  box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.25);
+}
+
+/* buat button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #14b8a6, #06b6d4);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* buat text bagian bawh */
+.bawah-text {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #555;
+}
+.bawah-text a {
+  color: #06b6d4;
+  font-weight: 600;
+  text-decoration: none;
+}
+.bawah-text a:hover {
+  text-decoration: underline;
+}
